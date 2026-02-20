@@ -30,4 +30,4 @@ This project covers basic to intermediate network configurations, including:
 1. Download and install [Cisco Packet Tracer](https://www.netacad.com/courses/packet-tracer) (Ensure you have a version that supports opening this file format).
 2. Clone this repository or download it as a .zip file:
    ```bash
-   git clone <Repository_URL>
+   [git clone <Repository_URL>](https://github.com/SalmonSama/1101183_PROJECT_IN_NETWORK_ADMINISTRATION.git)
